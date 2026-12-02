@@ -467,6 +467,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0935,Gavin Newsom,democratic-presidential-nominee-2028
 2026-11-29,0.0885,Gavin Newsom,democratic-presidential-nominee-2028
 2026-12-01,0.1195,Gavin Newsom,democratic-presidential-nominee-2028
+2026-12-02,0.115,Gavin Newsom,democratic-presidential-nominee-2028
 2025-07-19,0.175,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
 2025-07-20,0.165,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
 2025-07-21,0.165,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
@@ -938,6 +939,7 @@ date,price,candidate,event_slug
 2026-11-28,0.1715,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
 2026-11-29,0.1705,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
 2026-12-01,0.1705,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
+2026-12-02,0.171,Alexandria Ocasio-Cortez,democratic-presidential-nominee-2028
 2025-07-19,0.115,Pete Buttigieg,democratic-presidential-nominee-2028
 2025-07-20,0.125,Pete Buttigieg,democratic-presidential-nominee-2028
 2025-07-21,0.125,Pete Buttigieg,democratic-presidential-nominee-2028
@@ -1422,6 +1424,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0565,Pete Buttigieg,democratic-presidential-nominee-2028
 2026-11-29,0.0565,Pete Buttigieg,democratic-presidential-nominee-2028
 2026-12-01,0.0565,Pete Buttigieg,democratic-presidential-nominee-2028
+2026-12-02,0.0565,Pete Buttigieg,democratic-presidential-nominee-2028
 2025-07-19,0.07,Josh Shapiro,democratic-presidential-nominee-2028
 2025-07-20,0.065,Josh Shapiro,democratic-presidential-nominee-2028
 2025-07-21,0.066,Josh Shapiro,democratic-presidential-nominee-2028
@@ -1895,6 +1898,7 @@ date,price,candidate,event_slug
 2026-11-28,0.061,Josh Shapiro,democratic-presidential-nominee-2028
 2026-11-29,0.0615,Josh Shapiro,democratic-presidential-nominee-2028
 2026-12-01,0.0615,Josh Shapiro,democratic-presidential-nominee-2028
+2026-12-02,0.0595,Josh Shapiro,democratic-presidential-nominee-2028
 2025-07-19,0.045,Kamala Harris,democratic-presidential-nominee-2028
 2025-07-20,0.045,Kamala Harris,democratic-presidential-nominee-2028
 2025-07-21,0.045,Kamala Harris,democratic-presidential-nominee-2028
@@ -2367,6 +2371,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0465,Kamala Harris,democratic-presidential-nominee-2028
 2026-11-29,0.0465,Kamala Harris,democratic-presidential-nominee-2028
 2026-12-01,0.0425,Kamala Harris,democratic-presidential-nominee-2028
+2026-12-02,0.0415,Kamala Harris,democratic-presidential-nominee-2028
 2025-07-19,0.0415,Gretchen Whitmer,democratic-presidential-nominee-2028
 2025-07-20,0.041,Gretchen Whitmer,democratic-presidential-nominee-2028
 2025-07-21,0.041,Gretchen Whitmer,democratic-presidential-nominee-2028
@@ -2848,6 +2853,7 @@ date,price,candidate,event_slug
 2026-11-28,0.007,Gretchen Whitmer,democratic-presidential-nominee-2028
 2026-11-29,0.007,Gretchen Whitmer,democratic-presidential-nominee-2028
 2026-12-01,0.0065,Gretchen Whitmer,democratic-presidential-nominee-2028
+2026-12-02,0.0065,Gretchen Whitmer,democratic-presidential-nominee-2028
 2025-07-19,0.03,Andy Beshear,democratic-presidential-nominee-2028
 2025-07-20,0.0345,Andy Beshear,democratic-presidential-nominee-2028
 2025-07-21,0.0345,Andy Beshear,democratic-presidential-nominee-2028
@@ -3322,6 +3328,7 @@ date,price,candidate,event_slug
 2026-11-28,0.033,Andy Beshear,democratic-presidential-nominee-2028
 2026-11-29,0.0325,Andy Beshear,democratic-presidential-nominee-2028
 2026-12-01,0.0315,Andy Beshear,democratic-presidential-nominee-2028
+2026-12-02,0.0315,Andy Beshear,democratic-presidential-nominee-2028
 2025-07-19,0.037,Jon Ossoff,democratic-presidential-nominee-2028
 2025-07-20,0.039,Jon Ossoff,democratic-presidential-nominee-2028
 2025-07-21,0.0375,Jon Ossoff,democratic-presidential-nominee-2028
@@ -3800,6 +3807,7 @@ date,price,candidate,event_slug
 2026-11-28,0.239,Jon Ossoff,democratic-presidential-nominee-2028
 2026-11-29,0.2435,Jon Ossoff,democratic-presidential-nominee-2028
 2026-12-01,0.2395,Jon Ossoff,democratic-presidential-nominee-2028
+2026-12-02,0.2405,Jon Ossoff,democratic-presidential-nominee-2028
 2025-07-19,0.0115,Mark Kelly,democratic-presidential-nominee-2028
 2025-07-20,0.0135,Mark Kelly,democratic-presidential-nominee-2028
 2025-07-21,0.0135,Mark Kelly,democratic-presidential-nominee-2028
@@ -4276,6 +4284,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0195,Mark Kelly,democratic-presidential-nominee-2028
 2026-11-29,0.0195,Mark Kelly,democratic-presidential-nominee-2028
 2026-12-01,0.0215,Mark Kelly,democratic-presidential-nominee-2028
+2026-12-02,0.0215,Mark Kelly,democratic-presidential-nominee-2028
 2025-07-19,0.265,JD Vance,presidential-election-winner-2028
 2025-07-20,0.265,JD Vance,presidential-election-winner-2028
 2025-07-21,0.265,JD Vance,presidential-election-winner-2028
@@ -4759,6 +4768,7 @@ date,price,candidate,event_slug
 2026-11-28,0.1205,JD Vance,presidential-election-winner-2028
 2026-11-29,0.095,JD Vance,presidential-election-winner-2028
 2026-12-01,0.1015,JD Vance,presidential-election-winner-2028
+2026-12-02,0.0995,JD Vance,presidential-election-winner-2028
 2025-07-19,0.145,Gavin Newsom,presidential-election-winner-2028
 2025-07-20,0.135,Gavin Newsom,presidential-election-winner-2028
 2025-07-21,0.135,Gavin Newsom,presidential-election-winner-2028
@@ -5225,6 +5235,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0705,Gavin Newsom,presidential-election-winner-2028
 2026-11-29,0.0705,Gavin Newsom,presidential-election-winner-2028
 2026-12-01,0.0675,Gavin Newsom,presidential-election-winner-2028
+2026-12-02,0.0705,Gavin Newsom,presidential-election-winner-2028
 2025-07-19,0.095,Alexandria Ocasio-Cortez,presidential-election-winner-2028
 2025-07-20,0.095,Alexandria Ocasio-Cortez,presidential-election-winner-2028
 2025-07-21,0.095,Alexandria Ocasio-Cortez,presidential-election-winner-2028
@@ -5695,6 +5706,7 @@ date,price,candidate,event_slug
 2026-11-28,0.1065,Alexandria Ocasio-Cortez,presidential-election-winner-2028
 2026-11-29,0.1135,Alexandria Ocasio-Cortez,presidential-election-winner-2028
 2026-12-01,0.1055,Alexandria Ocasio-Cortez,presidential-election-winner-2028
+2026-12-02,0.1055,Alexandria Ocasio-Cortez,presidential-election-winner-2028
 2025-07-19,0.075,Pete Buttigieg,presidential-election-winner-2028
 2025-07-20,0.075,Pete Buttigieg,presidential-election-winner-2028
 2025-07-21,0.075,Pete Buttigieg,presidential-election-winner-2028
@@ -6177,6 +6189,7 @@ date,price,candidate,event_slug
 2026-11-28,0.034,Pete Buttigieg,presidential-election-winner-2028
 2026-11-29,0.0335,Pete Buttigieg,presidential-election-winner-2028
 2026-12-01,0.0335,Pete Buttigieg,presidential-election-winner-2028
+2026-12-02,0.0335,Pete Buttigieg,presidential-election-winner-2028
 2025-07-19,0.045,Josh Shapiro,presidential-election-winner-2028
 2025-07-20,0.045,Josh Shapiro,presidential-election-winner-2028
 2025-07-21,0.045,Josh Shapiro,presidential-election-winner-2028
@@ -6648,6 +6661,7 @@ date,price,candidate,event_slug
 2026-11-28,0.034,Josh Shapiro,presidential-election-winner-2028
 2026-11-29,0.0345,Josh Shapiro,presidential-election-winner-2028
 2026-12-01,0.0345,Josh Shapiro,presidential-election-winner-2028
+2026-12-02,0.0345,Josh Shapiro,presidential-election-winner-2028
 2025-07-19,0.05,Marco Rubio,presidential-election-winner-2028
 2025-07-20,0.055,Marco Rubio,presidential-election-winner-2028
 2025-07-21,0.055,Marco Rubio,presidential-election-winner-2028
@@ -7114,6 +7128,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0825,Marco Rubio,presidential-election-winner-2028
 2026-11-29,0.0825,Marco Rubio,presidential-election-winner-2028
 2026-12-01,0.0835,Marco Rubio,presidential-election-winner-2028
+2026-12-02,0.0895,Marco Rubio,presidential-election-winner-2028
 2025-07-19,0.0355,Gretchen Whitmer,presidential-election-winner-2028
 2025-07-20,0.0395,Gretchen Whitmer,presidential-election-winner-2028
 2025-07-21,0.033,Gretchen Whitmer,presidential-election-winner-2028
@@ -7598,6 +7613,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0045,Gretchen Whitmer,presidential-election-winner-2028
 2026-11-29,0.0045,Gretchen Whitmer,presidential-election-winner-2028
 2026-12-01,0.0035,Gretchen Whitmer,presidential-election-winner-2028
+2026-12-02,0.0035,Gretchen Whitmer,presidential-election-winner-2028
 2025-07-19,0.02,Andy Beshear,presidential-election-winner-2028
 2025-07-20,0.019,Andy Beshear,presidential-election-winner-2028
 2025-07-21,0.019,Andy Beshear,presidential-election-winner-2028
@@ -8068,6 +8084,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0175,Andy Beshear,presidential-election-winner-2028
 2026-11-29,0.0165,Andy Beshear,presidential-election-winner-2028
 2026-12-01,0.0175,Andy Beshear,presidential-election-winner-2028
+2026-12-02,0.0175,Andy Beshear,presidential-election-winner-2028
 2025-07-19,0.044,Kamala Harris,presidential-election-winner-2028
 2025-07-20,0.0405,Kamala Harris,presidential-election-winner-2028
 2025-07-21,0.0355,Kamala Harris,presidential-election-winner-2028
@@ -8541,6 +8558,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0285,Kamala Harris,presidential-election-winner-2028
 2026-11-29,0.0285,Kamala Harris,presidential-election-winner-2028
 2026-12-01,0.0285,Kamala Harris,presidential-election-winner-2028
+2026-12-02,0.0295,Kamala Harris,presidential-election-winner-2028
 2026-02-12,0.024,Jon Ossoff,presidential-election-winner-2028
 2026-02-13,0.0255,Jon Ossoff,presidential-election-winner-2028
 2026-02-14,0.014,Jon Ossoff,presidential-election-winner-2028
@@ -8797,6 +8815,7 @@ date,price,candidate,event_slug
 2026-11-28,0.1585,Jon Ossoff,presidential-election-winner-2028
 2026-11-29,0.1595,Jon Ossoff,presidential-election-winner-2028
 2026-12-01,0.1645,Jon Ossoff,presidential-election-winner-2028
+2026-12-02,0.1715,Jon Ossoff,presidential-election-winner-2028
 2026-08-13,0.008,Mark Kelly,presidential-election-winner-2028
 2026-08-14,0.012,Mark Kelly,presidential-election-winner-2028
 2026-08-15,0.0095,Mark Kelly,presidential-election-winner-2028
@@ -8901,6 +8920,7 @@ date,price,candidate,event_slug
 2026-11-28,0.0155,Mark Kelly,presidential-election-winner-2028
 2026-11-29,0.0155,Mark Kelly,presidential-election-winner-2028
 2026-12-01,0.0145,Mark Kelly,presidential-election-winner-2028
+2026-12-02,0.013,Mark Kelly,presidential-election-winner-2028
 2025-07-19,0.0645,Marco Rubio,republican-presidential-nominee-2028
 2025-07-20,0.071,Marco Rubio,republican-presidential-nominee-2028
 2025-07-21,0.074,Marco Rubio,republican-presidential-nominee-2028
@@ -9395,3 +9415,4 @@ date,price,candidate,event_slug
 2026-11-28,0.2405,Marco Rubio,republican-presidential-nominee-2028
 2026-11-29,0.223,Marco Rubio,republican-presidential-nominee-2028
 2026-12-01,0.2165,Marco Rubio,republican-presidential-nominee-2028
+2026-12-02,0.2125,Marco Rubio,republican-presidential-nominee-2028
