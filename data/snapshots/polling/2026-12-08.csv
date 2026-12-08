@@ -1,0 +1,956 @@
+poll_date,pollster,candidate_lastname,pct
+"September 29, 2026",270toWin,Beshear,2.0
+"September 29, 2026",270toWin,Buttigieg,10.0
+"September 29, 2026",270toWin,Harris,30.3
+"September 29, 2026",270toWin,Kelly,7.0
+"September 29, 2026",270toWin,Newsom,14.3
+"September 29, 2026",270toWin,Ocasio-Cortez,9.0
+"September 29, 2026",270toWin,Ossoff,7.0
+"September 29, 2026",270toWin,Shapiro,5.0
+"November 26, 2026",RealClearPolitics,Beshear,3.6
+"November 26, 2026",RealClearPolitics,Buttigieg,13.0
+"November 26, 2026",RealClearPolitics,Harris,20.0
+"November 26, 2026",RealClearPolitics,Kelly,5.5
+"November 26, 2026",RealClearPolitics,Newsom,13.0
+"November 26, 2026",RealClearPolitics,Ocasio-Cortez,13.4
+"November 26, 2026",RealClearPolitics,Ossoff,13.8
+"November 26, 2026",RealClearPolitics,Shapiro,4.0
+Aggregate,Aggregate,Beshear,2.8
+Aggregate,Aggregate,Buttigieg,11.5
+Aggregate,Aggregate,Harris,25.4
+Aggregate,Aggregate,Kelly,6.3
+Aggregate,Aggregate,Newsom,13.7
+Aggregate,Aggregate,Ocasio-Cortez,11.2
+Aggregate,Aggregate,Ossoff,10.4
+Aggregate,Aggregate,Shapiro,4.5
+"November 30 – December 1, 2026",Prolific[1],Beshear,1.9
+"November 30 – December 1, 2026",Prolific[1],Buttigieg,7.1
+"November 30 – December 1, 2026",Prolific[1],Harris,19.5
+"November 30 – December 1, 2026",Prolific[1],Kelly,4.3
+"November 30 – December 1, 2026",Prolific[1],Newsom,11.4
+"November 30 – December 1, 2026",Prolific[1],Ocasio-Cortez,11.1
+"November 30 – December 1, 2026",Prolific[1],Ossoff,12.7
+"November 30 – December 1, 2026",Prolific[1],Shapiro,3.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Beshear,2.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Buttigieg,9.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Harris,34.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Newsom,20.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Ocasio-Cortez,11.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Ossoff,9.0
+"November 20–23, 2026",Harvard CAPS/Harris[2],Shapiro,6.0
+"November 14–16, 2026",Emerson College[3],Beshear,4.0
+"November 14–16, 2026",Emerson College[3],Buttigieg,6.0
+"November 14–16, 2026",Emerson College[3],Harris,6.1
+"November 14–16, 2026",Emerson College[3],Kelly,2.6
+"November 14–16, 2026",Emerson College[3],Newsom,8.4
+"November 14–16, 2026",Emerson College[3],Ocasio-Cortez,12.1
+"November 14–16, 2026",Emerson College[3],Ossoff,16.5
+"November 14–16, 2026",Emerson College[3],Shapiro,2.0
+"November 14–16, 2026",Emerson College[3],Beshear,6.5
+"November 14–16, 2026",Emerson College[3],Buttigieg,13.8
+"November 14–16, 2026",Emerson College[3],Harris,15.5
+"November 14–16, 2026",Emerson College[3],Kelly,4.2
+"November 14–16, 2026",Emerson College[3],Newsom,11.3
+"November 14–16, 2026",Emerson College[3],Ocasio-Cortez,15.0
+"November 14–16, 2026",Emerson College[3],Ossoff,17.0
+"November 14–16, 2026",Emerson College[3],Shapiro,2.6
+"November 12–16, 2026",Echelon Insights[4],Beshear,2.0
+"November 12–16, 2026",Echelon Insights[4],Buttigieg,15.0
+"November 12–16, 2026",Echelon Insights[4],Harris,19.0
+"November 12–16, 2026",Echelon Insights[4],Kelly,5.0
+"November 12–16, 2026",Echelon Insights[4],Newsom,11.0
+"November 12–16, 2026",Echelon Insights[4],Ocasio-Cortez,10.0
+"November 12–16, 2026",Echelon Insights[4],Ossoff,10.0
+"November 12–16, 2026",Echelon Insights[4],Shapiro,4.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Beshear,1.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Buttigieg,15.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Harris,18.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Newsom,10.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Ocasio-Cortez,17.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Ossoff,12.0
+"November 11–13, 2026",Strength in Numbers/Verasight[5],Shapiro,4.0
+"November 8–12, 2026",Rainey Center[6],Beshear,5.0
+"November 8–12, 2026",Rainey Center[6],Buttigieg,8.0
+"November 8–12, 2026",Rainey Center[6],Harris,17.0
+"November 8–12, 2026",Rainey Center[6],Kelly,4.0
+"November 8–12, 2026",Rainey Center[6],Newsom,16.0
+"November 8–12, 2026",Rainey Center[6],Ocasio-Cortez,6.0
+"November 8–12, 2026",Rainey Center[6],Ossoff,10.0
+"November 8–12, 2026",Rainey Center[6],Shapiro,7.0
+"November 9–11, 2026",Economist/YouGov[7],Beshear,3.0
+"November 9–11, 2026",Economist/YouGov[7],Buttigieg,10.0
+"November 9–11, 2026",Economist/YouGov[7],Harris,20.0
+"November 9–11, 2026",Economist/YouGov[7],Kelly,4.0
+"November 9–11, 2026",Economist/YouGov[7],Newsom,13.0
+"November 9–11, 2026",Economist/YouGov[7],Ocasio-Cortez,12.0
+"November 9–11, 2026",Economist/YouGov[7],Ossoff,15.0
+"November 9–11, 2026",Economist/YouGov[7],Shapiro,3.0
+"November 4-5, 2026",Cygnal[8],Beshear,3.6
+"November 4-5, 2026",Cygnal[8],Buttigieg,18.5
+"November 4-5, 2026",Cygnal[8],Harris,13.6
+"November 4-5, 2026",Cygnal[8],Newsom,12.1
+"November 4-5, 2026",Cygnal[8],Ocasio-Cortez,17.9
+"November 4-5, 2026",Cygnal[8],Shapiro,6.4
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Beshear,3.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Buttigieg,9.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Harris,28.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Kelly,5.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Newsom,16.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Ocasio-Cortez,9.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Ossoff,7.0
+"October 30 – November 5, 2026",McLaughlin & Associates[9],Shapiro,3.0
+"October 28 – November 1, 2026",AtlasIntel[10],Beshear,3.9
+"October 28 – November 1, 2026",AtlasIntel[10],Buttigieg,15.8
+"October 28 – November 1, 2026",AtlasIntel[10],Harris,12.6
+"October 28 – November 1, 2026",AtlasIntel[10],Kelly,9.1
+"October 28 – November 1, 2026",AtlasIntel[10],Newsom,9.0
+"October 28 – November 1, 2026",AtlasIntel[10],Ocasio-Cortez,17.6
+"October 28 – November 1, 2026",AtlasIntel[10],Ossoff,18.2
+"October 28 – November 1, 2026",AtlasIntel[10],Shapiro,3.4
+October 9 – November 1,Lord Ashcroft Polls[11],Beshear,2.0
+October 9 – November 1,Lord Ashcroft Polls[11],Buttigieg,8.0
+October 9 – November 1,Lord Ashcroft Polls[11],Harris,26.0
+October 9 – November 1,Lord Ashcroft Polls[11],Kelly,4.0
+October 9 – November 1,Lord Ashcroft Polls[11],Newsom,15.0
+October 9 – November 1,Lord Ashcroft Polls[11],Ocasio-Cortez,9.0
+October 9 – November 1,Lord Ashcroft Polls[11],Ossoff,5.0
+October 9 – November 1,Lord Ashcroft Polls[11],Shapiro,4.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Beshear,2.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Buttigieg,10.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Harris,34.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Newsom,20.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Ocasio-Cortez,11.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Ossoff,7.0
+"October 24–26, 2026",Harvard CAPS/Harris[12],Shapiro,8.0
+"October 23–25, 2026",Leger[13],Beshear,2.0
+"October 23–25, 2026",Leger[13],Buttigieg,8.0
+"October 23–25, 2026",Leger[13],Harris,22.0
+"October 23–25, 2026",Leger[13],Kelly,7.0
+"October 23–25, 2026",Leger[13],Newsom,14.0
+"October 23–25, 2026",Leger[13],Ocasio-Cortez,7.0
+"October 23–25, 2026",Leger[13],Ossoff,6.0
+"October 23–25, 2026",Leger[13],Shapiro,4.0
+"October 12–19, 2026",New York Times/Siena College[14],Beshear,1.0
+"October 12–19, 2026",New York Times/Siena College[14],Buttigieg,8.0
+"October 12–19, 2026",New York Times/Siena College[14],Harris,11.0
+"October 12–19, 2026",New York Times/Siena College[14],Kelly,3.0
+"October 12–19, 2026",New York Times/Siena College[14],Newsom,11.0
+"October 12–19, 2026",New York Times/Siena College[14],Ocasio-Cortez,6.0
+"October 12–19, 2026",New York Times/Siena College[14],Ossoff,5.0
+"October 12–19, 2026",New York Times/Siena College[14],Shapiro,2.0
+"October 15–19, 2026",Echelon Insights[15],Beshear,2.0
+"October 15–19, 2026",Echelon Insights[15],Buttigieg,13.0
+"October 15–19, 2026",Echelon Insights[15],Harris,19.0
+"October 15–19, 2026",Echelon Insights[15],Kelly,7.0
+"October 15–19, 2026",Echelon Insights[15],Newsom,14.0
+"October 15–19, 2026",Echelon Insights[15],Ocasio-Cortez,13.0
+"October 15–19, 2026",Echelon Insights[15],Ossoff,5.0
+"October 15–19, 2026",Echelon Insights[15],Shapiro,4.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Beshear,3.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Buttigieg,10.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Harris,29.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Kelly,6.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Newsom,14.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Ocasio-Cortez,9.0
+"October 5–7, 2026",The Center Square/Noble Predictive Insights[16],Shapiro,5.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Beshear,3.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Buttigieg,9.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Harris,30.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Kelly,5.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Newsom,15.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Ocasio-Cortez,9.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Ossoff,8.0
+"October 2–5, 2026",Focaldata/Financial Times[17],Shapiro,5.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Buttigieg,11.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Harris,38.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Newsom,17.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Ocasio-Cortez,12.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Ossoff,6.0
+"September 26–28, 2026",Harvard CAPS/Harris[18],Shapiro,7.0
+"September 16–22, 2026",McLaughlin & Associates[19],Buttigieg,9.0
+"September 16–22, 2026",McLaughlin & Associates[19],Harris,29.0
+"September 16–22, 2026",McLaughlin & Associates[19],Kelly,8.0
+"September 16–22, 2026",McLaughlin & Associates[19],Newsom,12.0
+"September 16–22, 2026",McLaughlin & Associates[19],Ocasio-Cortez,8.0
+"September 16–22, 2026",McLaughlin & Associates[19],Shapiro,5.0
+"September 17–21, 2026",Echelon Insights[20],Beshear,2.0
+"September 17–21, 2026",Echelon Insights[20],Buttigieg,10.0
+"September 17–21, 2026",Echelon Insights[20],Harris,24.0
+"September 17–21, 2026",Echelon Insights[20],Kelly,7.0
+"September 17–21, 2026",Echelon Insights[20],Newsom,14.0
+"September 17–21, 2026",Echelon Insights[20],Ocasio-Cortez,7.0
+"September 17–21, 2026",Echelon Insights[20],Ossoff,8.0
+"September 17–21, 2026",Echelon Insights[20],Shapiro,3.0
+"September 13–15, 2026",Big Data Poll[21],Beshear,3.5
+"September 13–15, 2026",Big Data Poll[21],Buttigieg,10.3
+"September 13–15, 2026",Big Data Poll[21],Harris,26.7
+"September 13–15, 2026",Big Data Poll[21],Kelly,5.4
+"September 13–15, 2026",Big Data Poll[21],Newsom,16.1
+"September 13–15, 2026",Big Data Poll[21],Ocasio-Cortez,10.3
+"September 13–15, 2026",Big Data Poll[21],Ossoff,6.4
+"September 13–15, 2026",Big Data Poll[21],Shapiro,5.5
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Buttigieg,13.0
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Harris,32.0
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Newsom,21.0
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Ocasio-Cortez,9.0
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Ossoff,6.0
+"September 7–13, 2026",Veteran Action/The Honest Poll[22],Shapiro,5.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Beshear,3.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Buttigieg,13.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Harris,25.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Kelly,9.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Newsom,15.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Ocasio-Cortez,8.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Ossoff,10.0
+"September 3, 8–10, 2026",Liberal Currents/Center for Strategic Politics[23],Shapiro,6.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Beshear,3.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Buttigieg,9.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Harris,29.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Kelly,6.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Newsom,14.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Ocasio-Cortez,11.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Ossoff,7.0
+"August 28 – September 2, 2026",Focaldata/Financial Times[24],Shapiro,8.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Beshear,3.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Buttigieg,16.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Harris,17.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Kelly,10.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Newsom,14.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Ocasio-Cortez,14.0
+"August 25 – September 1, 2026",BGSU/YouGov[25],Shapiro,3.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Buttigieg,9.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Harris,42.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Newsom,18.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Ocasio-Cortez,9.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Ossoff,7.0
+"August 28–30, 2026",Harvard CAPS/Harris[26],Shapiro,7.0
+"August 28–30, 2026",Morning Consult[27],Buttigieg,9.0
+"August 28–30, 2026",Morning Consult[27],Harris,24.0
+"August 28–30, 2026",Morning Consult[27],Newsom,12.0
+"August 28–30, 2026",Morning Consult[27],Ossoff,7.0
+"August 26–28, 2026",Quantus Insights[28],Buttigieg,25.7
+"August 26–28, 2026",Quantus Insights[28],Harris,8.1
+"August 26–28, 2026",Quantus Insights[28],Newsom,7.1
+"August 26–28, 2026",Quantus Insights[28],Ocasio-Cortez,15.3
+"August 26–28, 2026",Quantus Insights[28],Ossoff,21.3
+"August 18–24, 2026",McLaughlin & Associates[29],Buttigieg,10.0
+"August 18–24, 2026",McLaughlin & Associates[29],Harris,29.0
+"August 18–24, 2026",McLaughlin & Associates[29],Kelly,7.0
+"August 18–24, 2026",McLaughlin & Associates[29],Newsom,16.0
+"August 18–24, 2026",McLaughlin & Associates[29],Ocasio-Cortez,9.0
+"August 18–24, 2026",McLaughlin & Associates[29],Shapiro,6.0
+"August 13–17, 2026",Echelon Insights[30],Beshear,2.0
+"August 13–17, 2026",Echelon Insights[30],Buttigieg,13.0
+"August 13–17, 2026",Echelon Insights[30],Harris,18.0
+"August 13–17, 2026",Echelon Insights[30],Kelly,7.0
+"August 13–17, 2026",Echelon Insights[30],Newsom,12.0
+"August 13–17, 2026",Echelon Insights[30],Ocasio-Cortez,11.0
+"August 13–17, 2026",Echelon Insights[30],Ossoff,5.0
+"August 13–17, 2026",Echelon Insights[30],Shapiro,6.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Beshear,3.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Buttigieg,12.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Harris,28.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Kelly,5.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Newsom,14.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Ocasio-Cortez,7.0
+"August 12-16, 2026",The Center Square/Noble Predictive Insights[31],Shapiro,5.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Beshear,1.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Buttigieg,13.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Harris,26.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Kelly,6.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Newsom,15.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Ocasio-Cortez,9.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Ossoff,5.0
+"August 7–11, 2026",Focaldata/Financial Times[32],Shapiro,8.0
+"July 26–29, 2026",Big Data Poll[33],Beshear,4.0
+"July 26–29, 2026",Big Data Poll[33],Buttigieg,7.4
+"July 26–29, 2026",Big Data Poll[33],Harris,29.7
+"July 26–29, 2026",Big Data Poll[33],Kelly,5.0
+"July 26–29, 2026",Big Data Poll[33],Newsom,14.3
+"July 26–29, 2026",Big Data Poll[33],Ocasio-Cortez,8.6
+"July 26–29, 2026",Big Data Poll[33],Ossoff,6.2
+"July 26–29, 2026",Big Data Poll[33],Shapiro,6.5
+"July 15–21, 2026",McLaughlin & Associates[34],Buttigieg,8.0
+"July 15–21, 2026",McLaughlin & Associates[34],Harris,28.0
+"July 15–21, 2026",McLaughlin & Associates[34],Kelly,7.0
+"July 15–21, 2026",McLaughlin & Associates[34],Newsom,17.0
+"July 15–21, 2026",McLaughlin & Associates[34],Ocasio-Cortez,10.0
+"July 15–21, 2026",McLaughlin & Associates[34],Shapiro,4.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Beshear,2.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Buttigieg,9.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Harris,31.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Kelly,3.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Newsom,14.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Ocasio-Cortez,7.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Ossoff,4.0
+"July 17–20, 2026",Daily Mail/J.L. Partners[35][36],Shapiro,5.0
+"July 19–20, 2026",Emerson College[37],Beshear,6.7
+"July 19–20, 2026",Emerson College[37],Buttigieg,18.8
+"July 19–20, 2026",Emerson College[37],Harris,8.1
+"July 19–20, 2026",Emerson College[37],Newsom,16.9
+"July 19–20, 2026",Emerson College[37],Ocasio-Cortez,12.5
+"July 19–20, 2026",Emerson College[37],Ossoff,12.6
+"July 19–20, 2026",Emerson College[37],Shapiro,5.0
+"July 9–13, 2026",Echelon Insights[38],Beshear,3.0
+"July 9–13, 2026",Echelon Insights[38],Buttigieg,13.0
+"July 9–13, 2026",Echelon Insights[38],Harris,21.0
+"July 9–13, 2026",Echelon Insights[38],Kelly,4.0
+"July 9–13, 2026",Echelon Insights[38],Newsom,14.0
+"July 9–13, 2026",Echelon Insights[38],Ocasio-Cortez,9.0
+"July 9–13, 2026",Echelon Insights[38],Ossoff,3.0
+"July 9–13, 2026",Echelon Insights[38],Shapiro,7.0
+"July 11–12, 2026",Harvard CAPS/Harris[39],Buttigieg,10.0
+"July 11–12, 2026",Harvard CAPS/Harris[39],Harris,37.0
+"July 11–12, 2026",Harvard CAPS/Harris[39],Newsom,24.0
+"July 11–12, 2026",Harvard CAPS/Harris[39],Ocasio-Cortez,9.0
+"July 11–12, 2026",Harvard CAPS/Harris[39],Shapiro,9.0
+"July 8–10, 2026",YouGov[40],Beshear,2.0
+"July 8–10, 2026",YouGov[40],Buttigieg,9.0
+"July 8–10, 2026",YouGov[40],Harris,17.0
+"July 8–10, 2026",YouGov[40],Kelly,3.0
+"July 8–10, 2026",YouGov[40],Newsom,13.0
+"July 8–10, 2026",YouGov[40],Ocasio-Cortez,10.0
+"July 8–10, 2026",YouGov[40],Ossoff,3.0
+"July 8–10, 2026",YouGov[40],Shapiro,1.0
+"July 3–7, 2026",Quantus Insights[41],Buttigieg,12.9
+"July 3–7, 2026",Quantus Insights[41],Harris,35.3
+"July 3–7, 2026",Quantus Insights[41],Newsom,17.7
+"July 3–7, 2026",Quantus Insights[41],Ocasio-Cortez,11.1
+"July 3–7, 2026",Quantus Insights[41],Shapiro,7.1
+"July 1–6, 2026",Manhattan Institute[42],Beshear,2.0
+"July 1–6, 2026",Manhattan Institute[42],Buttigieg,13.0
+"July 1–6, 2026",Manhattan Institute[42],Harris,19.0
+"July 1–6, 2026",Manhattan Institute[42],Kelly,6.0
+"July 1–6, 2026",Manhattan Institute[42],Newsom,15.0
+"July 1–6, 2026",Manhattan Institute[42],Ocasio-Cortez,12.0
+"July 1–6, 2026",Manhattan Institute[42],Ossoff,3.0
+"July 1–6, 2026",Manhattan Institute[42],Shapiro,4.0
+"July 1–4, 2026",Zogby Analytics[43],Buttigieg,9.2
+"July 1–4, 2026",Zogby Analytics[43],Harris,37.5
+"July 1–4, 2026",Zogby Analytics[43],Kelly,5.9
+"July 1–4, 2026",Zogby Analytics[43],Newsom,19.1
+"July 1–4, 2026",Zogby Analytics[43],Ocasio-Cortez,12.3
+"July 1–4, 2026",Zogby Analytics[43],Shapiro,7.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Beshear,2.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Buttigieg,8.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Harris,33.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Kelly,5.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Newsom,15.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Ocasio-Cortez,9.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Ossoff,2.0
+"June 26–30, 2026",Focaldata/Financial Times[44],Shapiro,7.0
+"June 26-28, 2026",Big Data Poll[45],Beshear,2.2
+"June 26-28, 2026",Big Data Poll[45],Buttigieg,9.5
+"June 26-28, 2026",Big Data Poll[45],Harris,28.8
+"June 26-28, 2026",Big Data Poll[45],Kelly,6.4
+"June 26-28, 2026",Big Data Poll[45],Newsom,15.6
+"June 26-28, 2026",Big Data Poll[45],Ocasio-Cortez,8.3
+"June 26-28, 2026",Big Data Poll[45],Ossoff,3.5
+"June 26-28, 2026",Big Data Poll[45],Shapiro,6.9
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Beshear,3.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Buttigieg,11.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Harris,29.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Kelly,5.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Newsom,15.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Ocasio-Cortez,6.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Ossoff,2.0
+"June 24–26, 2026",Daily Mail/J.L. Partners[46],Shapiro,4.0
+"June 17–23, 2026",McLaughlin & Associates[47],Buttigieg,8.0
+"June 17–23, 2026",McLaughlin & Associates[47],Harris,26.0
+"June 17–23, 2026",McLaughlin & Associates[47],Kelly,3.0
+"June 17–23, 2026",McLaughlin & Associates[47],Newsom,16.0
+"June 17–23, 2026",McLaughlin & Associates[47],Ocasio-Cortez,9.0
+"June 17–23, 2026",McLaughlin & Associates[47],Shapiro,5.0
+"June 11–14, 2026",Echelon Insights[48],Beshear,2.0
+"June 11–14, 2026",Echelon Insights[48],Buttigieg,14.0
+"June 11–14, 2026",Echelon Insights[48],Harris,20.0
+"June 11–14, 2026",Echelon Insights[48],Kelly,4.0
+"June 11–14, 2026",Echelon Insights[48],Newsom,14.0
+"June 11–14, 2026",Echelon Insights[48],Ocasio-Cortez,12.0
+"June 11–14, 2026",Echelon Insights[48],Ossoff,2.0
+"June 11–14, 2026",Echelon Insights[48],Shapiro,6.0
+"June 1–4, 2026",The Center Square/Noble Predictive Insights[49],Beshear,2.0
+"June 1–4, 2026",The Center Square/Noble Predictive Insights[49],Buttigieg,11.0
+"June 1–4, 2026",The Center Square/Noble Predictive Insights[49],Harris,27.0
+"June 1–4, 2026",The Center Square/Noble Predictive Insights[49],Newsom,14.0
+"June 1–4, 2026",The Center Square/Noble Predictive Insights[49],Ocasio-Cortez,8.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Beshear,3.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Buttigieg,8.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Harris,37.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Kelly,5.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Newsom,17.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Ocasio-Cortez,7.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Ossoff,2.0
+"May 29–June 1, 2026",Focaldata/Financial Times[50],Shapiro,3.0
+"May 29–31, 2026",Harvard CAPS/Harris[51],Harris,44.0
+"May 29–31, 2026",Harvard CAPS/Harris[51],Newsom,26.0
+"May 29–31, 2026",Harvard CAPS/Harris[51],Ocasio-Cortez,8.0
+"May 29–31, 2026",Harvard CAPS/Harris[51],Shapiro,10.0
+"May 26–28, 2026",I&I/TIPP[52],Beshear,2.0
+"May 26–28, 2026",I&I/TIPP[52],Buttigieg,6.0
+"May 26–28, 2026",I&I/TIPP[52],Harris,31.0
+"May 26–28, 2026",I&I/TIPP[52],Kelly,4.0
+"May 26–28, 2026",I&I/TIPP[52],Newsom,14.0
+"May 26–28, 2026",I&I/TIPP[52],Ocasio-Cortez,5.0
+"May 26–28, 2026",I&I/TIPP[52],Ossoff,1.0
+"May 26–28, 2026",I&I/TIPP[52],Shapiro,6.0
+"May 24–25, 2026",Emerson College[53],Beshear,8.5
+"May 24–25, 2026",Emerson College[53],Buttigieg,17.9
+"May 24–25, 2026",Emerson College[53],Harris,9.9
+"May 24–25, 2026",Emerson College[53],Newsom,15.9
+"May 24–25, 2026",Emerson College[53],Ocasio-Cortez,11.1
+"May 24–25, 2026",Emerson College[53],Shapiro,10.0
+"May 16–20, 2026",Overton Insights[54],Beshear,3.0
+"May 16–20, 2026",Overton Insights[54],Buttigieg,16.0
+"May 16–20, 2026",Overton Insights[54],Harris,9.0
+"May 16–20, 2026",Overton Insights[54],Kelly,4.0
+"May 16–20, 2026",Overton Insights[54],Newsom,13.0
+"May 16–20, 2026",Overton Insights[54],Ocasio-Cortez,12.0
+"May 16–20, 2026",Overton Insights[54],Shapiro,8.0
+"May 14–18, 2026",Echelon Insights[55],Beshear,2.0
+"May 14–18, 2026",Echelon Insights[55],Buttigieg,10.0
+"May 14–18, 2026",Echelon Insights[55],Harris,23.0
+"May 14–18, 2026",Echelon Insights[55],Kelly,6.0
+"May 14–18, 2026",Echelon Insights[55],Newsom,17.0
+"May 14–18, 2026",Echelon Insights[55],Ocasio-Cortez,11.0
+"May 14–18, 2026",Echelon Insights[55],Ossoff,1.0
+"May 14–18, 2026",Echelon Insights[55],Shapiro,5.0
+"May 12–18, 2026",McLaughlin & Associates[56],Buttigieg,9.0
+"May 12–18, 2026",McLaughlin & Associates[56],Harris,28.0
+"May 12–18, 2026",McLaughlin & Associates[56],Newsom,16.0
+"May 12–18, 2026",McLaughlin & Associates[56],Ocasio-Cortez,7.0
+"May 12–18, 2026",McLaughlin & Associates[56],Shapiro,6.0
+"May 6–11, 2026",Lake Research Partners[57],Beshear,3.0
+"May 6–11, 2026",Lake Research Partners[57],Buttigieg,16.0
+"May 6–11, 2026",Lake Research Partners[57],Harris,26.0
+"May 6–11, 2026",Lake Research Partners[57],Kelly,8.0
+"May 6–11, 2026",Lake Research Partners[57],Newsom,17.0
+"May 6–11, 2026",Lake Research Partners[57],Ocasio-Cortez,10.0
+"May 6–11, 2026",Lake Research Partners[57],Shapiro,7.0
+"May 4–7, 2026",AtlasIntel[58],Beshear,4.1
+"May 4–7, 2026",AtlasIntel[58],Buttigieg,22.4
+"May 4–7, 2026",AtlasIntel[58],Harris,12.9
+"May 4–7, 2026",AtlasIntel[58],Newsom,21.2
+"May 4–7, 2026",AtlasIntel[58],Ocasio-Cortez,26.0
+"May 4–7, 2026",AtlasIntel[58],Shapiro,2.4
+"May 1–5, 2026",Focaldata/Financial Times[59],Beshear,2.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Buttigieg,9.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Harris,38.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Kelly,6.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Newsom,16.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Ocasio-Cortez,9.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Ossoff,1.0
+"May 1–5, 2026",Focaldata/Financial Times[59],Shapiro,5.0
+"April 23–26, 2026",Harvard CAPS/Harris[60],Harris,50.0
+"April 23–26, 2026",Harvard CAPS/Harris[60],Newsom,22.0
+"April 23–26, 2026",Harvard CAPS/Harris[60],Ocasio-Cortez,8.0
+"April 23–26, 2026",Harvard CAPS/Harris[60],Shapiro,9.0
+"April 21–23, 2026",Verasight[61],Buttigieg,12.0
+"April 21–23, 2026",Verasight[61],Harris,22.0
+"April 21–23, 2026",Verasight[61],Kelly,6.0
+"April 21–23, 2026",Verasight[61],Newsom,15.0
+"April 21–23, 2026",Verasight[61],Ocasio-Cortez,13.0
+"April 21–23, 2026",Verasight[61],Shapiro,4.0
+"April 17–20, 2026",Echelon Insights[62],Beshear,2.0
+"April 17–20, 2026",Echelon Insights[62],Buttigieg,12.0
+"April 17–20, 2026",Echelon Insights[62],Harris,22.0
+"April 17–20, 2026",Echelon Insights[62],Kelly,3.0
+"April 17–20, 2026",Echelon Insights[62],Newsom,21.0
+"April 17–20, 2026",Echelon Insights[62],Ocasio-Cortez,10.0
+"April 17–20, 2026",Echelon Insights[62],Ossoff,2.0
+"April 17–20, 2026",Echelon Insights[62],Shapiro,5.0
+"April 8–15, 2026",McLaughlin & Associates[63],Buttigieg,10.0
+"April 8–15, 2026",McLaughlin & Associates[63],Harris,29.0
+"April 8–15, 2026",McLaughlin & Associates[63],Newsom,15.0
+"April 8–15, 2026",McLaughlin & Associates[63],Ocasio-Cortez,4.0
+"April 8–15, 2026",McLaughlin & Associates[63],Shapiro,4.0
+"April 8–13, 2026",YouGov[64],Beshear,2.0
+"April 8–13, 2026",YouGov[64],Buttigieg,9.0
+"April 8–13, 2026",YouGov[64],Harris,24.0
+"April 8–13, 2026",YouGov[64],Kelly,5.0
+"April 8–13, 2026",YouGov[64],Newsom,12.0
+"April 8–13, 2026",YouGov[64],Ocasio-Cortez,9.0
+"April 8–13, 2026",YouGov[64],Shapiro,4.0
+"March 25–26, 2026",Harvard CAPS/Harris[65],Harris,41.0
+"March 25–26, 2026",Harvard CAPS/Harris[65],Newsom,26.0
+"March 25–26, 2026",Harvard CAPS/Harris[65],Ocasio-Cortez,8.0
+"March 25–26, 2026",Harvard CAPS/Harris[65],Shapiro,10.0
+"March 18–20, 2026",Daily Mail/J.L. Partners[66][67],Buttigieg,10.0
+"March 18–20, 2026",Daily Mail/J.L. Partners[66][67],Harris,22.0
+"March 18–20, 2026",Daily Mail/J.L. Partners[66][67],Newsom,19.0
+"March 18–20, 2026",Daily Mail/J.L. Partners[66][67],Ocasio-Cortez,7.0
+"March 18–20, 2026",Daily Mail/J.L. Partners[66][67],Shapiro,8.0
+"March 12–16, 2026",Echelon Insights[68],Beshear,3.0
+"March 12–16, 2026",Echelon Insights[68],Buttigieg,9.0
+"March 12–16, 2026",Echelon Insights[68],Harris,21.0
+"March 12–16, 2026",Echelon Insights[68],Kelly,4.0
+"March 12–16, 2026",Echelon Insights[68],Newsom,19.0
+"March 12–16, 2026",Echelon Insights[68],Ocasio-Cortez,11.0
+"March 12–16, 2026",Echelon Insights[68],Ossoff,1.0
+"March 12–16, 2026",Echelon Insights[68],Shapiro,5.0
+"March 6–10, 2026",Focaldata[69],Beshear,2.0
+"March 6–10, 2026",Focaldata[69],Buttigieg,8.0
+"March 6–10, 2026",Focaldata[69],Harris,39.0
+"March 6–10, 2026",Focaldata[69],Kelly,4.0
+"March 6–10, 2026",Focaldata[69],Newsom,22.0
+"March 6–10, 2026",Focaldata[69],Ocasio-Cortez,11.0
+"March 6–10, 2026",Focaldata[69],Ossoff,2.0
+"March 6–10, 2026",Focaldata[69],Shapiro,6.0
+"March 4–9, 2026",McLaughlin & Associates[70],Buttigieg,9.0
+"March 4–9, 2026",McLaughlin & Associates[70],Harris,20.0
+"March 4–9, 2026",McLaughlin & Associates[70],Newsom,19.0
+"March 4–9, 2026",McLaughlin & Associates[70],Ocasio-Cortez,11.0
+"March 4–9, 2026",McLaughlin & Associates[70],Shapiro,5.0
+"March 3–9, 2026",Yale Youth Poll[71],Beshear,2.4
+"March 3–9, 2026",Yale Youth Poll[71],Buttigieg,13.9
+"March 3–9, 2026",Yale Youth Poll[71],Harris,19.7
+"March 3–9, 2026",Yale Youth Poll[71],Kelly,6.7
+"March 3–9, 2026",Yale Youth Poll[71],Newsom,19.1
+"March 3–9, 2026",Yale Youth Poll[71],Ocasio-Cortez,12.7
+"March 3–9, 2026",Yale Youth Poll[71],Ossoff,1.4
+"March 3–9, 2026",Yale Youth Poll[71],Shapiro,3.5
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Beshear,2.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Buttigieg,7.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Harris,31.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Kelly,4.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Newsom,16.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Ocasio-Cortez,6.0
+"March 2–5, 2026",The Center Square/Noble Predictive Insights[72],Shapiro,5.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Beshear,2.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Buttigieg,10.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Harris,23.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Kelly,5.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Newsom,19.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Ocasio-Cortez,7.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Ossoff,1.0
+"February 25–27, 2026",Daily Mail/J.L. Partners[73],Shapiro,5.0
+"February 25–26, 2026",Harvard CAPS/Harris[74],Harris,39.0
+"February 25–26, 2026",Harvard CAPS/Harris[74],Newsom,24.0
+"February 25–26, 2026",Harvard CAPS/Harris[74],Ocasio-Cortez,14.0
+"February 25–26, 2026",Harvard CAPS/Harris[74],Shapiro,10.0
+"February 19–23, 2026",Echelon Insights[75],Beshear,2.0
+"February 19–23, 2026",Echelon Insights[75],Buttigieg,8.0
+"February 19–23, 2026",Echelon Insights[75],Harris,18.0
+"February 19–23, 2026",Echelon Insights[75],Kelly,4.0
+"February 19–23, 2026",Echelon Insights[75],Newsom,24.0
+"February 19–23, 2026",Echelon Insights[75],Ocasio-Cortez,9.0
+"February 19–23, 2026",Echelon Insights[75],Ossoff,1.0
+"February 19–23, 2026",Echelon Insights[75],Shapiro,4.0
+"February 21–22, 2026",Emerson College[76],Beshear,5.1
+"February 21–22, 2026",Emerson College[76],Buttigieg,15.7
+"February 21–22, 2026",Emerson College[76],Harris,12.8
+"February 21–22, 2026",Emerson College[76],Newsom,19.6
+"February 21–22, 2026",Emerson College[76],Ocasio-Cortez,9.1
+"February 21–22, 2026",Emerson College[76],Shapiro,7.0
+"February 13–18, 2026",BGSU/YouGov[77],Beshear,3.0
+"February 13–18, 2026",BGSU/YouGov[77],Buttigieg,11.0
+"February 13–18, 2026",BGSU/YouGov[77],Harris,18.0
+"February 13–18, 2026",BGSU/YouGov[77],Kelly,7.0
+"February 13–18, 2026",BGSU/YouGov[77],Newsom,21.0
+"February 13–18, 2026",BGSU/YouGov[77],Ocasio-Cortez,11.0
+"February 13–18, 2026",BGSU/YouGov[77],Shapiro,3.0
+"February 6–15, 2026",Manhattan Institute[78],Beshear,2.0
+"February 6–15, 2026",Manhattan Institute[78],Buttigieg,8.0
+"February 6–15, 2026",Manhattan Institute[78],Harris,23.0
+"February 6–15, 2026",Manhattan Institute[78],Kelly,4.0
+"February 6–15, 2026",Manhattan Institute[78],Newsom,20.0
+"February 6–15, 2026",Manhattan Institute[78],Ocasio-Cortez,7.0
+"February 6–15, 2026",Manhattan Institute[78],Ossoff,1.0
+"February 6–15, 2026",Manhattan Institute[78],Shapiro,5.0
+"February 9–12, 2026",Yahoo/YouGov[79],Buttigieg,13.0
+"February 9–12, 2026",Yahoo/YouGov[79],Harris,18.0
+"February 9–12, 2026",Yahoo/YouGov[79],Kelly,9.0
+"February 9–12, 2026",Yahoo/YouGov[79],Newsom,19.0
+"February 9–12, 2026",Yahoo/YouGov[79],Ocasio-Cortez,12.0
+"February 10, 2026",Focaldata[80],Beshear,1.0
+"February 10, 2026",Focaldata[80],Buttigieg,7.0
+"February 10, 2026",Focaldata[80],Harris,39.0
+"February 10, 2026",Focaldata[80],Kelly,6.0
+"February 10, 2026",Focaldata[80],Newsom,21.0
+"February 10, 2026",Focaldata[80],Ocasio-Cortez,10.0
+"February 10, 2026",Focaldata[80],Ossoff,1.0
+"February 10, 2026",Focaldata[80],Shapiro,7.0
+"January 28–29, 2026",Harvard CAPS/Harris[81],Harris,39.0
+"January 28–29, 2026",Harvard CAPS/Harris[81],Newsom,30.0
+"January 28–29, 2026",Harvard CAPS/Harris[81],Ocasio-Cortez,12.0
+"January 28–29, 2026",Harvard CAPS/Harris[81],Shapiro,9.0
+"January 27–29, 2026",I&I/TIPP[82],Beshear,2.0
+"January 27–29, 2026",I&I/TIPP[82],Buttigieg,5.0
+"January 27–29, 2026",I&I/TIPP[82],Harris,38.0
+"January 27–29, 2026",I&I/TIPP[82],Kelly,3.0
+"January 27–29, 2026",I&I/TIPP[82],Newsom,13.0
+"January 27–29, 2026",I&I/TIPP[82],Ocasio-Cortez,2.0
+"January 27–29, 2026",I&I/TIPP[82],Ossoff,2.0
+"January 27–29, 2026",I&I/TIPP[82],Shapiro,4.0
+"January 21–27, 2026",McLaughlin & Associates[83],Buttigieg,8.0
+"January 21–27, 2026",McLaughlin & Associates[83],Harris,27.0
+"January 21–27, 2026",McLaughlin & Associates[83],Newsom,14.0
+"January 21–27, 2026",McLaughlin & Associates[83],Ocasio-Cortez,7.0
+"January 21–27, 2026",McLaughlin & Associates[83],Shapiro,4.0
+"January 23–26, 2026",Focaldata[84],Beshear,2.0
+"January 23–26, 2026",Focaldata[84],Buttigieg,9.0
+"January 23–26, 2026",Focaldata[84],Harris,40.0
+"January 23–26, 2026",Focaldata[84],Kelly,6.0
+"January 23–26, 2026",Focaldata[84],Newsom,22.0
+"January 23–26, 2026",Focaldata[84],Ocasio-Cortez,9.0
+"January 23–26, 2026",Focaldata[84],Ossoff,1.0
+"January 23–26, 2026",Focaldata[84],Shapiro,4.0
+"January 22–26, 2026",Echelon Insights[85],Beshear,2.0
+"January 22–26, 2026",Echelon Insights[85],Buttigieg,8.0
+"January 22–26, 2026",Echelon Insights[85],Harris,21.0
+"January 22–26, 2026",Echelon Insights[85],Kelly,4.0
+"January 22–26, 2026",Echelon Insights[85],Newsom,27.0
+"January 22–26, 2026",Echelon Insights[85],Ocasio-Cortez,9.0
+"January 22–26, 2026",Echelon Insights[85],Shapiro,3.0
+"January 22–24, 2026",Big Data Poll[86],Beshear,2.5
+"January 22–24, 2026",Big Data Poll[86],Buttigieg,11.7
+"January 22–24, 2026",Big Data Poll[86],Harris,31.4
+"January 22–24, 2026",Big Data Poll[86],Newsom,22.2
+"January 22–24, 2026",Big Data Poll[86],Ocasio-Cortez,6.4
+"January 22–24, 2026",Big Data Poll[86],Shapiro,6.1
+"January 9–14, 2026",YouGov[87],Beshear,2.0
+"January 9–14, 2026",YouGov[87],Buttigieg,8.0
+"January 9–14, 2026",YouGov[87],Harris,20.0
+"January 9–14, 2026",YouGov[87],Kelly,7.0
+"January 9–14, 2026",YouGov[87],Newsom,17.0
+"January 9–14, 2026",YouGov[87],Ocasio-Cortez,9.0
+"January 9–14, 2026",YouGov[87],Shapiro,2.0
+"January 1–7, 2026",Zogby Analytics[88],Buttigieg,7.6
+"January 1–7, 2026",Zogby Analytics[88],Harris,30.4
+"January 1–7, 2026",Zogby Analytics[88],Kelly,7.3
+"January 1–7, 2026",Zogby Analytics[88],Newsom,20.7
+"January 1–7, 2026",Zogby Analytics[88],Ocasio-Cortez,11.0
+"January 1–7, 2026",Zogby Analytics[88],Shapiro,6.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Buttigieg,7.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Harris,30.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Newsom,21.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Ocasio-Cortez,3.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Shapiro,4.0
+"December 17–19, 2025",Daily Mail/J.L. Partners[89],Whitmer,2.0
+"December 15–19, 2025",AtlasIntel[90],Buttigieg,14.5
+"December 15–19, 2025",AtlasIntel[90],Harris,7.8
+"December 15–19, 2025",AtlasIntel[90],Newsom,35.4
+"December 15–19, 2025",AtlasIntel[90],Ocasio-Cortez,16.0
+"December 15–19, 2025",AtlasIntel[90],Shapiro,6.1
+"December 15–19, 2025",AtlasIntel[90],Whitmer,1.8
+"December 12–19, 2025",McLaughlin & Associates[91],Buttigieg,8.0
+"December 12–19, 2025",McLaughlin & Associates[91],Harris,27.0
+"December 12–19, 2025",McLaughlin & Associates[91],Newsom,17.0
+"December 12–19, 2025",McLaughlin & Associates[91],Ocasio-Cortez,6.0
+"December 12–19, 2025",McLaughlin & Associates[91],Shapiro,5.0
+"December 12–19, 2025",McLaughlin & Associates[91],Whitmer,2.0
+"December 11–15, 2025",Echelon Insights[92],Buttigieg,11.0
+"December 11–15, 2025",Echelon Insights[92],Harris,22.0
+"December 11–15, 2025",Echelon Insights[92],Newsom,23.0
+"December 11–15, 2025",Echelon Insights[92],Ocasio-Cortez,6.0
+"December 11–15, 2025",Echelon Insights[92],Shapiro,4.0
+"December 11–15, 2025",Echelon Insights[92],Whitmer,2.0
+"December 10–12, 2025",Big Data Poll[93],Buttigieg,10.0
+"December 10–12, 2025",Big Data Poll[93],Harris,31.1
+"December 10–12, 2025",Big Data Poll[93],Newsom,20.3
+"December 10–12, 2025",Big Data Poll[93],Ocasio-Cortez,6.3
+"December 10–12, 2025",Big Data Poll[93],Shapiro,6.4
+"December 10–12, 2025",Big Data Poll[93],Whitmer,3.1
+"November 17–24, 2025",McLaughlin & Associates[94],Buttigieg,8.0
+"November 17–24, 2025",McLaughlin & Associates[94],Harris,29.0
+"November 17–24, 2025",McLaughlin & Associates[94],Newsom,20.0
+"November 17–24, 2025",McLaughlin & Associates[94],Ocasio-Cortez,6.0
+"November 17–24, 2025",McLaughlin & Associates[94],Shapiro,4.0
+"November 17–24, 2025",McLaughlin & Associates[94],Whitmer,2.0
+"November 13–17, 2025",Echelon Insights[95],Buttigieg,12.0
+"November 13–17, 2025",Echelon Insights[95],Harris,17.0
+"November 13–17, 2025",Echelon Insights[95],Newsom,29.0
+"November 13–17, 2025",Echelon Insights[95],Ocasio-Cortez,6.0
+"November 13–17, 2025",Echelon Insights[95],Shapiro,3.0
+"November 13–17, 2025",Echelon Insights[95],Whitmer,1.0
+"October 29 – November 11, 2025",Yale Youth Poll[96],Buttigieg,13.8
+"October 29 – November 11, 2025",Yale Youth Poll[96],Harris,18.3
+"October 29 – November 11, 2025",Yale Youth Poll[96],Newsom,24.5
+"October 29 – November 11, 2025",Yale Youth Poll[96],Ocasio-Cortez,15.5
+"October 29 – November 11, 2025",Yale Youth Poll[96],Shapiro,4.1
+"October 29 – November 11, 2025",Yale Youth Poll[96],Whitmer,1.1
+"November 7–9, 2025",Morning Consult[97],Buttigieg,8.0
+"November 7–9, 2025",Morning Consult[97],Harris,29.0
+"November 7–9, 2025",Morning Consult[97],Newsom,20.0
+"November 7–9, 2025",Morning Consult[97],Ocasio-Cortez,7.0
+"November 6–9, 2025",YouGov[98],Buttigieg,10.0
+"November 6–9, 2025",YouGov[98],Harris,21.0
+"November 6–9, 2025",YouGov[98],Newsom,19.0
+"November 6–9, 2025",YouGov[98],Ocasio-Cortez,6.0
+"November 6–9, 2025",YouGov[98],Shapiro,3.0
+"November 6–9, 2025",YouGov[98],Whitmer,1.0
+"November 3–4, 2025",Emerson College[99],Buttigieg,8.6
+"November 3–4, 2025",Emerson College[99],Harris,10.3
+"November 3–4, 2025",Emerson College[99],Newsom,24.5
+"November 3–4, 2025",Emerson College[99],Ocasio-Cortez,2.8
+"November 3–4, 2025",Emerson College[99],Shapiro,2.6
+"November 3–4, 2025",Emerson College[99],Whitmer,1.0
+"October 27–29, 2025",Overton Insights[100],Buttigieg,7.0
+"October 27–29, 2025",Overton Insights[100],Harris,35.0
+"October 27–29, 2025",Overton Insights[100],Newsom,23.0
+"October 27–29, 2025",Overton Insights[100],Ocasio-Cortez,7.0
+"October 27–29, 2025",Overton Insights[100],Shapiro,5.0
+"October 27–29, 2025",Overton Insights[100],Whitmer,4.0
+"October 21–27, 2025",McLaughlin & Associates[101],Buttigieg,6.0
+"October 21–27, 2025",McLaughlin & Associates[101],Harris,25.0
+"October 21–27, 2025",McLaughlin & Associates[101],Newsom,22.0
+"October 21–27, 2025",McLaughlin & Associates[101],Ocasio-Cortez,4.0
+"October 21–27, 2025",McLaughlin & Associates[101],Shapiro,6.0
+"October 21–27, 2025",McLaughlin & Associates[101],Whitmer,1.0
+"October 16–20, 2025",Echelon Insights[102],Buttigieg,10.0
+"October 16–20, 2025",Echelon Insights[102],Harris,24.0
+"October 16–20, 2025",Echelon Insights[102],Newsom,15.0
+"October 16–20, 2025",Echelon Insights[102],Ocasio-Cortez,4.0
+"October 16–20, 2025",Echelon Insights[102],Shapiro,5.0
+"October 16–20, 2025",Echelon Insights[102],Whitmer,2.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Buttigieg,7.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Harris,33.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Newsom,21.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Ocasio-Cortez,8.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Shapiro,4.0
+"October 2–6, 2025",The Center Square/Noble Predictive Insights[103],Whitmer,3.0
+"September 26–29, 2025",Leger[104],Buttigieg,9.0
+"September 26–29, 2025",Leger[104],Harris,24.0
+"September 26–29, 2025",Leger[104],Newsom,19.0
+"September 26–29, 2025",Leger[104],Ocasio-Cortez,9.0
+"September 26–29, 2025",Leger[104],Shapiro,8.0
+"September 26–29, 2025",Leger[104],Whitmer,4.0
+"September 17–22, 2025",McLaughlin & Associates[105],Buttigieg,7.0
+"September 17–22, 2025",McLaughlin & Associates[105],Harris,21.0
+"September 17–22, 2025",McLaughlin & Associates[105],Newsom,22.0
+"September 17–22, 2025",McLaughlin & Associates[105],Ocasio-Cortez,5.0
+"September 17–22, 2025",McLaughlin & Associates[105],Shapiro,4.0
+"September 17–22, 2025",McLaughlin & Associates[105],Whitmer,1.0
+"September 18–22, 2025",Echelon Insights[106],Buttigieg,7.0
+"September 18–22, 2025",Echelon Insights[106],Harris,23.0
+"September 18–22, 2025",Echelon Insights[106],Newsom,17.0
+"September 18–22, 2025",Echelon Insights[106],Ocasio-Cortez,7.0
+"September 18–22, 2025",Echelon Insights[106],Shapiro,6.0
+"September 18–22, 2025",Echelon Insights[106],Whitmer,2.0
+"September 12–16, 2025",AtlasIntel[107],Buttigieg,12.1
+"September 12–16, 2025",AtlasIntel[107],Harris,20.5
+"September 12–16, 2025",AtlasIntel[107],Newsom,37.4
+"September 12–16, 2025",AtlasIntel[107],Ocasio-Cortez,10.8
+"September 12–16, 2025",AtlasIntel[107],Shapiro,2.1
+"September 12–16, 2025",AtlasIntel[107],Whitmer,0.3
+"September 5–8, 2025",YouGov[108],Buttigieg,6.0
+"September 5–8, 2025",YouGov[108],Harris,19.0
+"September 5–8, 2025",YouGov[108],Newsom,23.0
+"September 5–8, 2025",YouGov[108],Ocasio-Cortez,8.0
+"September 5–8, 2025",YouGov[108],Whitmer,2.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Buttigieg,10.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Harris,19.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Newsom,21.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Ocasio-Cortez,12.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Shapiro,4.0
+"August 29 – September 2, 2025",YouGov/Yahoo[109],Whitmer,2.0
+"August 29–31, 2025",Leger[110],Buttigieg,8.0
+"August 29–31, 2025",Leger[110],Harris,30.0
+"August 29–31, 2025",Leger[110],Newsom,24.0
+"August 29–31, 2025",Leger[110],Ocasio-Cortez,10.0
+"August 29–31, 2025",Leger[110],Shapiro,2.0
+"August 29–31, 2025",Leger[110],Whitmer,2.0
+"August 21–26, 2025",McLaughlin & Associates[111],Buttigieg,9.0
+"August 21–26, 2025",McLaughlin & Associates[111],Harris,27.0
+"August 21–26, 2025",McLaughlin & Associates[111],Newsom,18.0
+"August 21–26, 2025",McLaughlin & Associates[111],Ocasio-Cortez,4.0
+"August 21–26, 2025",McLaughlin & Associates[111],Shapiro,3.0
+"August 21–26, 2025",McLaughlin & Associates[111],Whitmer,2.0
+"August 25–26, 2025",Emerson College[112],Buttigieg,16.0
+"August 25–26, 2025",Emerson College[112],Harris,11.4
+"August 25–26, 2025",Emerson College[112],Newsom,25.1
+"August 25–26, 2025",Emerson College[112],Ocasio-Cortez,4.1
+"August 25–26, 2025",Emerson College[112],Shapiro,5.3
+"August 25–26, 2025",Emerson College[112],Whitmer,1.5
+"August 22–24, 2025",Morning Consult[113],Buttigieg,9.0
+"August 22–24, 2025",Morning Consult[113],Harris,29.0
+"August 22–24, 2025",Morning Consult[113],Newsom,19.0
+"August 22–24, 2025",Morning Consult[113],Ocasio-Cortez,6.0
+"August 22–24, 2025",Morning Consult[113],Shapiro,4.0
+"August 22–24, 2025",Morning Consult[113],Whitmer,2.0
+"August 14–17, 2025",Echelon Insights[114],Buttigieg,11.0
+"August 14–17, 2025",Echelon Insights[114],Harris,26.0
+"August 14–17, 2025",Echelon Insights[114],Newsom,13.0
+"August 14–17, 2025",Echelon Insights[114],Ocasio-Cortez,6.0
+"August 14–17, 2025",Echelon Insights[114],Shapiro,3.0
+"August 14–17, 2025",Echelon Insights[114],Whitmer,3.0
+"July 13–18, 2025",AtlasIntel[115],Buttigieg,26.7
+"July 13–18, 2025",AtlasIntel[115],Harris,14.5
+"July 13–18, 2025",AtlasIntel[115],Newsom,15.8
+"July 13–18, 2025",AtlasIntel[115],Ocasio-Cortez,18.5
+"July 13–18, 2025",AtlasIntel[115],Shapiro,3.2
+"July 13–18, 2025",AtlasIntel[115],Whitmer,1.4
+"July 10–14, 2025",Echelon Insights[116],Buttigieg,11.0
+"July 10–14, 2025",Echelon Insights[116],Harris,26.0
+"July 10–14, 2025",Echelon Insights[116],Newsom,10.0
+"July 10–14, 2025",Echelon Insights[116],Ocasio-Cortez,6.0
+"July 10–14, 2025",Echelon Insights[116],Shapiro,4.0
+"July 10–14, 2025",Echelon Insights[116],Whitmer,3.0
+"July 9–14, 2025",McLaughlin & Associates[117],Buttigieg,8.0
+"July 9–14, 2025",McLaughlin & Associates[117],Harris,25.0
+"July 9–14, 2025",McLaughlin & Associates[117],Newsom,9.0
+"July 9–14, 2025",McLaughlin & Associates[117],Ocasio-Cortez,9.0
+"July 9–14, 2025",McLaughlin & Associates[117],Shapiro,4.0
+"July 9–14, 2025",McLaughlin & Associates[117],Whitmer,4.0
+"June 23–26, 2025",Overton Insights[118],Buttigieg,11.0
+"June 23–26, 2025",Overton Insights[118],Harris,38.0
+"June 23–26, 2025",Overton Insights[118],Newsom,10.0
+"June 23–26, 2025",Overton Insights[118],Ocasio-Cortez,7.0
+"June 23–26, 2025",Overton Insights[118],Shapiro,7.0
+"June 23–26, 2025",Overton Insights[118],Whitmer,5.0
+"June 24–25, 2025",Emerson College[119],Buttigieg,15.6
+"June 24–25, 2025",Emerson College[119],Harris,12.6
+"June 24–25, 2025",Emerson College[119],Newsom,11.7
+"June 24–25, 2025",Emerson College[119],Ocasio-Cortez,7.1
+"June 24–25, 2025",Emerson College[119],Shapiro,7.0
+"June 24–25, 2025",Emerson College[119],Whitmer,3.1
+"June 12–16, 2025",co/efficient[120],Buttigieg,11.0
+"June 12–16, 2025",co/efficient[120],Harris,26.0
+"June 12–16, 2025",co/efficient[120],Newsom,21.0
+"June 12–16, 2025",co/efficient[120],Ocasio-Cortez,14.0
+"June 12–16, 2025",co/efficient[120],Shapiro,3.0
+"June 10–15, 2025",McLaughlin & Associates[122],Buttigieg,10.0
+"June 10–15, 2025",McLaughlin & Associates[122],Harris,30.0
+"June 10–15, 2025",McLaughlin & Associates[122],Newsom,8.0
+"June 10–15, 2025",McLaughlin & Associates[122],Ocasio-Cortez,7.0
+"June 10–15, 2025",McLaughlin & Associates[122],Shapiro,3.0
+"June 10–15, 2025",McLaughlin & Associates[122],Whitmer,3.0
+"June 13–15, 2025",Morning Consult[123],Buttigieg,7.0
+"June 13–15, 2025",Morning Consult[123],Harris,34.0
+"June 13–15, 2025",Morning Consult[123],Newsom,11.0
+"June 13–15, 2025",Morning Consult[123],Ocasio-Cortez,7.0
+"June 13–15, 2025",Morning Consult[123],Shapiro,2.0
+"June 13–15, 2025",Morning Consult[123],Whitmer,2.0
+"May 21–27, 2025",AtlasIntel[124],Buttigieg,31.5
+"May 21–27, 2025",AtlasIntel[124],Harris,16.6
+"May 21–27, 2025",AtlasIntel[124],Newsom,7.1
+"May 21–27, 2025",AtlasIntel[124],Ocasio-Cortez,19.4
+"May 21–27, 2025",AtlasIntel[124],Shapiro,4.8
+"May 21–27, 2025",AtlasIntel[124],Whitmer,3.7
+"May 21–26, 2025",McLaughlin & Associates[125],Buttigieg,10.0
+"May 21–26, 2025",McLaughlin & Associates[125],Harris,29.0
+"May 21–26, 2025",McLaughlin & Associates[125],Newsom,4.0
+"May 21–26, 2025",McLaughlin & Associates[125],Ocasio-Cortez,9.0
+"May 21–26, 2025",McLaughlin & Associates[125],Shapiro,6.0
+"May 21–26, 2025",McLaughlin & Associates[125],Whitmer,3.0
+"May 8–12, 2025",Echelon Insights[126],Buttigieg,10.0
+"May 8–12, 2025",Echelon Insights[126],Harris,32.0
+"May 8–12, 2025",Echelon Insights[126],Newsom,5.0
+"May 8–12, 2025",Echelon Insights[126],Ocasio-Cortez,8.0
+"May 8–12, 2025",Echelon Insights[126],Shapiro,2.0
+"May 8–12, 2025",Echelon Insights[126],Whitmer,2.0
+"April 22–29, 2025",McLaughlin & Associates[127],Buttigieg,6.0
+"April 22–29, 2025",McLaughlin & Associates[127],Harris,30.0
+"April 22–29, 2025",McLaughlin & Associates[127],Newsom,8.0
+"April 22–29, 2025",McLaughlin & Associates[127],Ocasio-Cortez,8.0
+"April 22–29, 2025",McLaughlin & Associates[127],Shapiro,4.0
+"April 22–29, 2025",McLaughlin & Associates[127],Whitmer,1.0
+"April 21–23, 2025",YouGov/The Times[128],Buttigieg,9.0
+"April 21–23, 2025",YouGov/The Times[128],Harris,28.0
+"April 21–23, 2025",YouGov/The Times[128],Newsom,7.0
+"April 21–23, 2025",YouGov/The Times[128],Ocasio-Cortez,7.0
+"April 21–23, 2025",YouGov/The Times[128],Shapiro,4.0
+"April 21–23, 2025",YouGov/The Times[128],Whitmer,1.0
+"April 21–23, 2025",Quantus Insights[129],Buttigieg,13.0
+"April 21–23, 2025",Quantus Insights[129],Harris,30.0
+"April 21–23, 2025",Quantus Insights[129],Newsom,7.0
+"April 21–23, 2025",Quantus Insights[129],Ocasio-Cortez,14.0
+"April 21–23, 2025",Quantus Insights[129],Shapiro,5.0
+"April 10–14, 2025",AtlasIntel[130],Buttigieg,27.7
+"April 10–14, 2025",AtlasIntel[130],Harris,24.1
+"April 10–14, 2025",AtlasIntel[130],Newsom,6.8
+"April 10–14, 2025",AtlasIntel[130],Ocasio-Cortez,15.9
+"April 10–14, 2025",AtlasIntel[130],Whitmer,8.6
+"April 10–14, 2025",Echelon Insights[131],Buttigieg,7.0
+"April 10–14, 2025",Echelon Insights[131],Harris,28.0
+"April 10–14, 2025",Echelon Insights[131],Newsom,4.0
+"April 10–14, 2025",Echelon Insights[131],Ocasio-Cortez,7.0
+"April 10–14, 2025",Echelon Insights[131],Shapiro,3.0
+"April 10–14, 2025",Echelon Insights[131],Whitmer,3.0
+"April 9–14, 2025",Data for Progress[132],Buttigieg,14.0
+"April 9–14, 2025",Data for Progress[132],Harris,18.0
+"April 9–14, 2025",Data for Progress[132],Newsom,8.0
+"April 9–14, 2025",Data for Progress[132],Ocasio-Cortez,12.0
+"April 9–14, 2025",Data for Progress[132],Shapiro,5.0
+"April 9–14, 2025",Data for Progress[132],Whitmer,4.0
+"April 1–3, 2025",Yale Youth Poll[133],Buttigieg,14.0
+"April 1–3, 2025",Yale Youth Poll[133],Harris,27.5
+"April 1–3, 2025",Yale Youth Poll[133],Newsom,6.4
+"April 1–3, 2025",Yale Youth Poll[133],Ocasio-Cortez,21.3
+"April 1–3, 2025",Yale Youth Poll[133],Shapiro,4.6
+"April 1–3, 2025",Yale Youth Poll[133],Whitmer,3.0
+"March 30 – April 1, 2025",YouGov/Economist[134],Buttigieg,10.0
+"March 30 – April 1, 2025",YouGov/Economist[134],Harris,25.0
+"March 30 – April 1, 2025",YouGov/Economist[134],Newsom,7.0
+"March 30 – April 1, 2025",YouGov/Economist[134],Ocasio-Cortez,8.0
+"March 30 – April 1, 2025",YouGov/Economist[134],Whitmer,2.0
+"March 14–16, 2025",Morning Consult[135],Buttigieg,10.0
+"March 14–16, 2025",Morning Consult[135],Harris,36.0
+"March 14–16, 2025",Morning Consult[135],Newsom,5.0
+"March 14–16, 2025",Morning Consult[135],Ocasio-Cortez,5.0
+"March 14–16, 2025",Morning Consult[135],Shapiro,4.0
+"March 14–16, 2025",Morning Consult[135],Whitmer,2.0
+"March 10–13, 2025",Echelon Insights[136],Buttigieg,10.0
+"March 10–13, 2025",Echelon Insights[136],Harris,33.0
+"March 10–13, 2025",Echelon Insights[136],Newsom,7.0
+"March 10–13, 2025",Echelon Insights[136],Ocasio-Cortez,7.0
+"March 10–13, 2025",Echelon Insights[136],Shapiro,2.0
+"March 10–13, 2025",Echelon Insights[136],Whitmer,2.0
+"February 13–16, 2025",SurveyUSA[137],Buttigieg,11.0
+"February 13–16, 2025",SurveyUSA[137],Harris,37.0
+"February 13–16, 2025",SurveyUSA[137],Newsom,9.0
+"February 13–16, 2025",SurveyUSA[137],Ocasio-Cortez,7.0
+"February 13–16, 2025",SurveyUSA[137],Shapiro,6.0
+"February 13–16, 2025",SurveyUSA[137],Whitmer,4.0
+"February 11–18, 2025",McLaughlin & Associates[138],Buttigieg,8.0
+"February 11–18, 2025",McLaughlin & Associates[138],Harris,36.0
+"February 11–18, 2025",McLaughlin & Associates[138],Newsom,4.0
+"February 11–18, 2025",McLaughlin & Associates[138],Ocasio-Cortez,3.0
+"February 11–18, 2025",McLaughlin & Associates[138],Shapiro,3.0
+"February 11–18, 2025",McLaughlin & Associates[138],Whitmer,4.0
+"February 10–13, 2025",Echelon Insights[139],Buttigieg,10.0
+"February 10–13, 2025",Echelon Insights[139],Harris,36.0
+"February 10–13, 2025",Echelon Insights[139],Newsom,6.0
+"February 10–13, 2025",Echelon Insights[139],Ocasio-Cortez,5.0
+"February 10–13, 2025",Echelon Insights[139],Shapiro,3.0
+"February 10–13, 2025",Echelon Insights[139],Whitmer,4.0
+"January 22–27, 2025",McLaughlin & Associates[140],Buttigieg,9.0
+"January 22–27, 2025",McLaughlin & Associates[140],Harris,33.0
+"January 22–27, 2025",McLaughlin & Associates[140],Newsom,7.0
+"January 22–27, 2025",McLaughlin & Associates[140],Ocasio-Cortez,6.0
+"January 22–27, 2025",McLaughlin & Associates[140],Shapiro,3.0
+"January 22–27, 2025",McLaughlin & Associates[140],Whitmer,3.0
+"December 11–16, 2024",McLaughlin & Associates[141],Buttigieg,12.0
+"December 11–16, 2024",McLaughlin & Associates[141],Harris,35.0
+"December 11–16, 2024",McLaughlin & Associates[141],Newsom,7.0
+"December 11–16, 2024",McLaughlin & Associates[141],Ocasio-Cortez,3.0
+"December 11–16, 2024",McLaughlin & Associates[141],Shapiro,5.0
+"December 11–16, 2024",McLaughlin & Associates[141],Whitmer,3.0
+"November 20–22, 2024",Emerson College[142],Buttigieg,4.0
+"November 20–22, 2024",Emerson College[142],Harris,37.0
+"November 20–22, 2024",Emerson College[142],Newsom,7.0
+"November 20–22, 2024",Emerson College[142],Ocasio-Cortez,1.0
+"November 20–22, 2024",Emerson College[142],Shapiro,3.0
+"November 20–22, 2024",Emerson College[142],Whitmer,3.0
+"November 14–18, 2024",Echelon Insights[143],Buttigieg,6.0
+"November 14–18, 2024",Echelon Insights[143],Harris,41.0
+"November 14–18, 2024",Echelon Insights[143],Newsom,8.0
+"November 14–18, 2024",Echelon Insights[143],Ocasio-Cortez,4.0
+"November 14–18, 2024",Echelon Insights[143],Shapiro,7.0
+"November 14–18, 2024",Echelon Insights[143],Whitmer,3.0
+"November 15–17, 2024",Morning Consult[144],Buttigieg,9.0
+"November 15–17, 2024",Morning Consult[144],Harris,43.0
+"November 15–17, 2024",Morning Consult[144],Newsom,8.0
+"November 15–17, 2024",Morning Consult[144],Ocasio-Cortez,4.0
+"November 15–17, 2024",Morning Consult[144],Shapiro,5.0
+"November 15–17, 2024",Morning Consult[144],Whitmer,3.0
+"May 28–29, 2024",Morning Consult/Politico[145],Buttigieg,10.0
+"May 28–29, 2024",Morning Consult/Politico[145],Harris,21.0
+"May 28–29, 2024",Morning Consult/Politico[145],Newsom,10.0
+"May 28–29, 2024",Morning Consult/Politico[145],Shapiro,3.0
+"May 28–29, 2024",Morning Consult/Politico[145],Whitmer,4.0
+"January 16–18, 2024",Echelon Insights[146],Buttigieg,13.0
+"January 16–18, 2024",Echelon Insights[146],Harris,33.0
+"January 16–18, 2024",Echelon Insights[146],Newsom,11.0
+"January 16–18, 2024",Echelon Insights[146],Shapiro,2.0
+"January 16–18, 2024",Echelon Insights[146],Whitmer,3.0
