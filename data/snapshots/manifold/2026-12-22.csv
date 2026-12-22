@@ -1,0 +1,18 @@
+pulled_at,contest,question,slug,candidate,probability,liquidity
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Kamala Harris,0.05973049927977047,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Gretchen Whitmer,0.007289863521695816,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Gavin Newsom,0.12284832658360495,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Pete Buttigieg,0.09,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Josh Shapiro,0.04759300452327895,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Andy Beshear,0.03968379253621562,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Alexandria Ocasio-Cortez,0.009892801330037303,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Jon Ossoff,0.22638137136591283,32000
+2026-12-22T17:58:16.293838+00:00,dem_nominee,2028 Democratic nominee?,2028-democratic-nominee,Mark Kelly,0.02975885870705789,32000
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Gavin Newsom,0.09100818397170538,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Kamala Harris,0.05406511366578964,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Gretchen Whitmer,0.011763476050627495,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Pete Buttigieg,0.04631343301862688,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Alexandria Ocasio-Cortez,0.023889202213493835,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Josh Shapiro,0.0428434545365029,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Andy Beshear,0.021182922077173916,2820
+2026-12-22T17:58:16.293838+00:00,president,Who will win the 2028 US presidential election?,who-will-win-the-2028-us-presidenti,Marco Rubio,0.10071293711273155,2820
