@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "prices": {
-    "nominee": 0.118,
-    "president": 0.0665
+    "nominee": 0.104,
+    "president": 0.0645
   },
   "early_rank": 2,
   "poll_means": {
@@ -19,34 +19,34 @@
   "risk_free": 0.048499999999999995,
   "summary": {
     "nominee": {
-      "mean": 0.18525871588668757,
-      "p5": 0.0704449014352893,
-      "p10": 0.07671028902924999,
-      "p25": 0.08998896667746778,
-      "median": 0.12887681481873586,
+      "mean": 0.17902578622242096,
+      "p5": 0.05948521283436517,
+      "p10": 0.06521097916233995,
+      "p25": 0.07752603475424709,
+      "median": 0.11957192438264955,
       "p75": 0.2644914508331613,
       "p90": 0.3701486855937763,
       "p95": 0.41709466296377606
     },
     "conditional": {
-      "mean": 0.5918666575768702,
-      "p5": 0.3985406054619269,
-      "p10": 0.4587093119565845,
-      "p25": 0.5219017676370952,
-      "median": 0.5796419771920678,
-      "p75": 0.6530017494869054,
-      "p90": 0.7644939390573983,
-      "p95": 0.8275274026490445
+      "mean": 0.6200885311656366,
+      "p5": 0.40007833219894173,
+      "p10": 0.4732273651889688,
+      "p25": 0.5579338642857545,
+      "median": 0.6223814874368303,
+      "p75": 0.6876385061110036,
+      "p90": 0.7686652293800489,
+      "p95": 0.8279619399083188
     },
     "president": {
-      "mean": 0.1096377321609265,
-      "p5": 0.036201430411309805,
-      "p10": 0.04145061388813172,
-      "p25": 0.05212079046623832,
-      "median": 0.07906018423557998,
-      "p75": 0.15378228655021678,
-      "p90": 0.22081078375148322,
-      "p95": 0.258579317660822
+      "mean": 0.11099692011512934,
+      "p5": 0.03222969886517755,
+      "p10": 0.03739574561009796,
+      "p25": 0.047654931904448104,
+      "median": 0.07501299280953534,
+      "p75": 0.16160968831177863,
+      "p90": 0.23256801399666738,
+      "p95": 0.270834747790621
     }
   },
   "lanes": {
@@ -161,15 +161,15 @@
       ]
     },
     "market_structure": {
-      "mean": 0.0915075121915901,
-      "p5": 0.06573781567323381,
-      "p10": 0.07050098479655222,
-      "p25": 0.07919027645950792,
-      "median": 0.09003543944809159,
-      "p75": 0.10220467215163227,
-      "p90": 0.11445143909248907,
-      "p95": 0.12221297561379535,
-      "market_price": 0.118
+      "mean": 0.07902539033250695,
+      "p5": 0.055192348861819646,
+      "p10": 0.0595284804189214,
+      "p25": 0.06749097578159502,
+      "median": 0.0775141571692061,
+      "p75": 0.08891301031220902,
+      "p90": 0.10050165760866309,
+      "p95": 0.10790573819388717,
+      "market_price": 0.104
     },
     "fundamentals": {
       "mean": 0.6196549374341415,
@@ -184,46 +184,46 @@
       "shrunk_base_rate": 0.6875
     },
     "market_implied_conditional": {
-      "mean": 0.5635783144263624,
-      "p5": 0.4711238687749907,
-      "p10": 0.4914338222047377,
-      "p25": 0.5256744773584315,
-      "median": 0.5635548829941801,
-      "p75": 0.6016518377706828,
-      "p90": 0.6355729580408718,
-      "p95": 0.656047838021431
+      "mean": 0.6202132086609375,
+      "p5": 0.5184678665769887,
+      "p10": 0.5408188000000373,
+      "p25": 0.5785003538425422,
+      "median": 0.6201874225663251,
+      "p75": 0.6621128018034509,
+      "p90": 0.6994427101863903,
+      "p95": 0.7219751438954759
     }
   },
   "contracts": {
     "nominee": {
       "label": "Democratic nomination",
-      "market_price": 0.118,
-      "fair_median": 0.12887681481873586,
-      "fair_p10": 0.07671028902924999,
+      "market_price": 0.104,
+      "fair_median": 0.11957192438264955,
+      "fair_p10": 0.06521097916233995,
       "fair_p90": 0.3701486855937763,
-      "years_to_resolution": 1.672826830937714,
+      "years_to_resolution": 1.6700889801505818,
       "risk_free": 0.048499999999999995,
-      "npv_per_dollar_of_price": 0.36565898440697525,
-      "npv_median": -0.008939592573470398,
-      "npv_p10": -0.05713265059758767,
-      "kelly_fraction": 0.06566366500766925,
+      "npv_per_dollar_of_price": 0.4943368540669775,
+      "npv_median": -0.0035214151765217885,
+      "npv_p10": -0.05374825838084413,
+      "kelly_fraction": 0.0733925352397528,
       "verdict": "FAIR",
-      "gate_detail": "median/price = 1.09x (gate 1.5x: FAIL); p10 NPV = -0.057 (FAIL)"
+      "gate_detail": "median/price = 1.15x (gate 1.5x: FAIL); p10 NPV = -0.054 (FAIL)"
     },
     "president": {
       "label": "Presidency",
-      "market_price": 0.0665,
-      "fair_median": 0.07906018423557998,
-      "fair_p10": 0.04145061388813172,
-      "fair_p90": 0.22081078375148322,
-      "years_to_resolution": 1.8617385352498288,
+      "market_price": 0.0645,
+      "fair_median": 0.07501299280953534,
+      "fair_p10": 0.03739574561009796,
+      "fair_p90": 0.23256801399666738,
+      "years_to_resolution": 1.8590006844626967,
       "risk_free": 0.048499999999999995,
-      "npv_per_dollar_of_price": 0.3591665806905237,
-      "npv_median": -0.004112300580274687,
-      "npv_p10": -0.03854771582676342,
-      "kelly_fraction": 0.03588276357436545,
+      "npv_per_dollar_of_price": 0.4208098009287145,
+      "npv_median": -0.005809012698302722,
+      "npv_p10": -0.04025592319902465,
+      "kelly_fraction": 0.03943481373865945,
       "verdict": "FAIR",
-      "gate_detail": "median/price = 1.19x (gate 1.5x: FAIL); p10 NPV = -0.039 (FAIL)"
+      "gate_detail": "median/price = 1.16x (gate 1.5x: FAIL); p10 NPV = -0.040 (FAIL)"
     }
   },
   "scenarios": [
@@ -231,60 +231,54 @@
       "milestone": "Candidacy announcement window",
       "date": "2027-06-30",
       "convergence_kappa": 0.25,
-      "assumed_exit_price": 0.1207,
-      "return_pct": -6.2,
-      "annualized_pct": -11.9,
+      "assumed_exit_price": 0.1079,
+      "return_pct": -5.9,
+      "annualized_pct": -11.4,
       "beats_carry": false
     },
     {
       "milestone": "Post early states (IA/NH/SC)",
       "date": "2028-02-15",
       "convergence_kappa": 0.5,
-      "assumed_exit_price": 0.1234,
-      "return_pct": -3.9,
-      "annualized_pct": -3.4,
+      "assumed_exit_price": 0.1118,
+      "return_pct": -2.1,
+      "annualized_pct": -1.9,
       "beats_carry": false
     },
     {
       "milestone": "Post Super Tuesday",
       "date": "2028-03-15",
       "convergence_kappa": 0.75,
-      "assumed_exit_price": 0.1262,
-      "return_pct": -1.6,
-      "annualized_pct": -1.3,
+      "assumed_exit_price": 0.1157,
+      "return_pct": 1.6,
+      "annualized_pct": 1.3,
       "beats_carry": false
     }
   ],
   "implied_conditionals": [
     {
       "candidate": "Jon Ossoff",
-      "nominee_price": 0.2445,
-      "president_price": 0.167,
-      "implied_conditional": 0.6830265848670757
+      "nominee_price": 0.2635,
+      "president_price": 0.171,
+      "implied_conditional": 0.6489563567362429
     },
     {
       "candidate": "Marco Rubio",
-      "nominee_price": 0.2165,
-      "president_price": 0.0965,
-      "implied_conditional": 0.4457274826789838
+      "nominee_price": 0.2385,
+      "president_price": 0.0995,
+      "implied_conditional": 0.4171907756813418
     },
     {
       "candidate": "Ron DeSantis",
-      "nominee_price": 0.1255,
-      "president_price": 0.044,
-      "implied_conditional": 0.35059760956175295
+      "nominee_price": 0.1135,
+      "president_price": 0.042,
+      "implied_conditional": 0.3700440528634361
     },
     {
       "candidate": "Gavin Newsom",
-      "nominee_price": 0.118,
-      "president_price": 0.0665,
-      "implied_conditional": 0.5635593220338984
-    },
-    {
-      "candidate": "John McEntee",
-      "nominee_price": 0.0795,
-      "president_price": 0.0325,
-      "implied_conditional": 0.4088050314465409
+      "nominee_price": 0.104,
+      "president_price": 0.0645,
+      "implied_conditional": 0.6201923076923077
     },
     {
       "candidate": "Pete Buttigieg",
@@ -293,22 +287,28 @@
       "implied_conditional": 0.6026490066225165
     },
     {
+      "candidate": "John McEntee",
+      "nominee_price": 0.0695,
+      "president_price": 0.039,
+      "implied_conditional": 0.5611510791366906
+    },
+    {
       "candidate": "Kamala Harris",
-      "nominee_price": 0.057,
+      "nominee_price": 0.0565,
       "president_price": 0.034,
-      "implied_conditional": 0.5964912280701754
+      "implied_conditional": 0.6017699115044248
     },
     {
       "candidate": "Josh Shapiro",
-      "nominee_price": 0.053,
-      "president_price": 0.0295,
-      "implied_conditional": 0.5566037735849056
+      "nominee_price": 0.0525,
+      "president_price": 0.029,
+      "implied_conditional": 0.5523809523809524
     },
     {
       "candidate": "Abdul El-Sayed",
-      "nominee_price": 0.045,
-      "president_price": 0.0325,
-      "implied_conditional": 0.7222222222222223
+      "nominee_price": 0.0475,
+      "president_price": 0.0305,
+      "implied_conditional": 0.6421052631578947
     },
     {
       "candidate": "Raphael Warnock",
@@ -330,21 +330,15 @@
     },
     {
       "candidate": "Mark Kelly",
-      "nominee_price": 0.0255,
+      "nominee_price": 0.0275,
       "president_price": 0.016,
-      "implied_conditional": 0.627450980392157
+      "implied_conditional": 0.5818181818181818
     },
     {
       "candidate": "Wes Moore",
-      "nominee_price": 0.0245,
+      "nominee_price": 0.0235,
       "president_price": 0.0115,
-      "implied_conditional": 0.4693877551020408
-    },
-    {
-      "candidate": "Ro Khanna",
-      "nominee_price": 0.0225,
-      "president_price": 0.012,
-      "implied_conditional": 0.5333333333333333
+      "implied_conditional": 0.48936170212765956
     },
     {
       "candidate": "Ted Cruz",
@@ -353,58 +347,57 @@
       "implied_conditional": 0.24444444444444444
     },
     {
+      "candidate": "Ro Khanna",
+      "nominee_price": 0.022,
+      "president_price": 0.012,
+      "implied_conditional": 0.5454545454545455
+    },
+    {
       "candidate": "Tucker Carlson",
-      "nominee_price": 0.0225,
-      "president_price": 0.0115,
-      "implied_conditional": 0.5111111111111111
+      "nominee_price": 0.0205,
+      "president_price": 0.0105,
+      "implied_conditional": 0.5121951219512195
     }
   ],
   "venues": [
     {
       "candidate": "Jon Ossoff",
-      "polymarket": 0.2445,
+      "polymarket": 0.2635,
       "kalshi": null,
-      "manifold": 0.2468,
-      "spread": 0.0023
+      "manifold": 0.24,
+      "spread": 0.0235
     },
     {
       "candidate": "Gavin Newsom",
-      "polymarket": 0.118,
+      "polymarket": 0.104,
       "kalshi": null,
-      "manifold": 0.1104,
-      "spread": 0.0076
+      "manifold": 0.11,
+      "spread": 0.006
     },
     {
       "candidate": "Pete Buttigieg",
       "polymarket": 0.0755,
       "kalshi": null,
-      "manifold": 0.0802,
-      "spread": 0.0047
+      "manifold": 0.0992,
+      "spread": 0.0237
     },
     {
       "candidate": "Kamala Harris",
-      "polymarket": 0.057,
+      "polymarket": 0.0565,
       "kalshi": null,
-      "manifold": 0.0607,
-      "spread": 0.0037
+      "manifold": 0.0596,
+      "spread": 0.0031
     },
     {
       "candidate": "Josh Shapiro",
-      "polymarket": 0.053,
+      "polymarket": 0.0525,
       "kalshi": null,
-      "manifold": 0.0472,
-      "spread": 0.0058
+      "manifold": 0.0451,
+      "spread": 0.0074
     },
     {
       "candidate": "Abdul El-Sayed",
-      "polymarket": 0.045,
-      "kalshi": null,
-      "manifold": null,
-      "spread": 0.0
-    },
-    {
-      "candidate": "J.B. Pritzker",
-      "polymarket": 0.038,
+      "polymarket": 0.0475,
       "kalshi": null,
       "manifold": null,
       "spread": 0.0
@@ -417,29 +410,36 @@
       "spread": 0.0
     },
     {
+      "candidate": "J.B. Pritzker",
+      "polymarket": 0.036,
+      "kalshi": null,
+      "manifold": null,
+      "spread": 0.0
+    },
+    {
       "candidate": "Andy Beshear",
       "polymarket": 0.0355,
       "kalshi": null,
-      "manifold": 0.0391,
-      "spread": 0.0036
+      "manifold": 0.0374,
+      "spread": 0.0019
     },
     {
       "candidate": "Mark Kelly",
-      "polymarket": 0.0255,
+      "polymarket": 0.0275,
       "kalshi": null,
-      "manifold": 0.0301,
-      "spread": 0.0046
+      "manifold": 0.0355,
+      "spread": 0.008
     },
     {
       "candidate": "Wes Moore",
-      "polymarket": 0.0245,
+      "polymarket": 0.0235,
       "kalshi": null,
       "manifold": null,
       "spread": 0.0
     },
     {
       "candidate": "Ro Khanna",
-      "polymarket": 0.0225,
+      "polymarket": 0.022,
       "kalshi": null,
       "manifold": null,
       "spread": 0.0
@@ -447,29 +447,19 @@
   ],
   "gdelt": [
     {
-      "candidate": "JD Vance",
-      "avg_tone": -1.71,
-      "avg_volume": 0.1551
+      "candidate": "Alexandria Ocasio-Cortez",
+      "avg_tone": -0.8,
+      "avg_volume": 0.0831
     },
     {
       "candidate": "Jon Ossoff",
-      "avg_tone": -0.43,
+      "avg_tone": -0.54,
       "avg_volume": NaN
     },
     {
       "candidate": "Pete Buttigieg",
-      "avg_tone": -0.33,
-      "avg_volume": NaN
-    },
-    {
-      "candidate": "Gavin Newsom",
-      "avg_tone": -1.78,
-      "avg_volume": 0.1045
-    },
-    {
-      "candidate": "Alexandria Ocasio-Cortez",
-      "avg_tone": -0.77,
-      "avg_volume": 0.0832
+      "avg_tone": NaN,
+      "avg_volume": 0.0076
     }
   ],
   "endorsements": [],
