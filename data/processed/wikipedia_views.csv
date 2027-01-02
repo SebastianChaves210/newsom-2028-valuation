@@ -1,5 +1,4 @@
 date,candidate,views
-2025-12-31,Gavin Newsom,8585
 2026-01-01,Gavin Newsom,8695
 2026-01-02,Gavin Newsom,8104
 2026-01-03,Gavin Newsom,7364
@@ -365,7 +364,7 @@ date,candidate,views
 2026-12-29,Gavin Newsom,3858
 2026-12-30,Gavin Newsom,4640
 2026-12-31,Gavin Newsom,4422
-2025-12-31,Alexandria Ocasio-Cortez,6164
+2027-01-01,Gavin Newsom,8231
 2026-01-01,Alexandria Ocasio-Cortez,10163
 2026-01-02,Alexandria Ocasio-Cortez,11005
 2026-01-03,Alexandria Ocasio-Cortez,9880
@@ -731,7 +730,7 @@ date,candidate,views
 2026-12-29,Alexandria Ocasio-Cortez,5235
 2026-12-30,Alexandria Ocasio-Cortez,5048
 2026-12-31,Alexandria Ocasio-Cortez,5114
-2025-12-31,Jon Ossoff,970
+2027-01-01,Alexandria Ocasio-Cortez,4933
 2026-01-01,Jon Ossoff,1064
 2026-01-02,Jon Ossoff,1034
 2026-01-03,Jon Ossoff,1008
@@ -1097,7 +1096,7 @@ date,candidate,views
 2026-12-29,Jon Ossoff,9074
 2026-12-30,Jon Ossoff,8572
 2026-12-31,Jon Ossoff,8616
-2025-12-31,Pete Buttigieg,2755
+2027-01-01,Jon Ossoff,9895
 2026-01-01,Pete Buttigieg,2897
 2026-01-02,Pete Buttigieg,2535
 2026-01-03,Pete Buttigieg,3097
@@ -1463,7 +1462,7 @@ date,candidate,views
 2026-12-29,Pete Buttigieg,2265
 2026-12-30,Pete Buttigieg,2216
 2026-12-31,Pete Buttigieg,2237
-2025-12-31,JD Vance,11817
+2027-01-01,Pete Buttigieg,2273
 2026-01-01,JD Vance,12012
 2026-01-02,JD Vance,12102
 2026-01-03,JD Vance,17026
@@ -1829,3 +1828,4 @@ date,candidate,views
 2026-12-29,JD Vance,8232
 2026-12-30,JD Vance,7798
 2026-12-31,JD Vance,6468
+2027-01-01,JD Vance,7892
